@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeLearn Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            CodeLearn Hub
+        </div>
+
+    </header>
+
+    <!-- Home Section -->
+
+    <section id="homePage" class="home-page">
+
+        <h1>Programming Categories</h1>
+
+        <div class="card-container">
+
+            <div class="category-card"
+                onclick="openCategory('html')">
+                HTML
+            </div>
+
+            <div class="category-card"
+                onclick="openCategory('css')">
+                CSS
+            </div>
+
+            <div class="category-card"
+                onclick="openCategory('javascript')">
+                JavaScript
+            </div>
+
+            <div class="category-card"
+                onclick="openCategory('php')">
+                PHP
+            </div>
+
+            <div class="category-card"
+                onclick="openCategory('react')">
+                React
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Questions Section -->
+
+    <section id="questionPage"
+        class="question-page hidden">
+
+        <button class="back-btn"
+            onclick="goBack()">
+
+            ← Back
+
+        </button>
+
+        <h2 id="categoryTitle"></h2>
+
+        <div id="questionsContainer">
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            © 2026 CodeLearn Hub |
+            Educational Coding Platform
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
